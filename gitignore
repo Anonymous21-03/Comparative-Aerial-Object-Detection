@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Datasets (store locally, don't push to GitHub)
+./datasets
+datasets/
+data/
+*.zip
+*.tar.gz
+
+# Model checkpoints (too large)
+checkpoints/
+*.pth
+*.pt
+runs/
+
+# Results and logs
+results/
+logs/
+*.log
+tensorboard/
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Cache
+.cache/
+*.cache
+
+# Google Colab specific
+.colab_files/
+
+# Large files
+*.zip
+*.rar
+*.7z
+
+# CSV/Data exports (optional - include if small)
+# *.csv
